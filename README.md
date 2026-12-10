@@ -2,7 +2,7 @@
 
 Automated API test suite for the public [Restful Booker](https://restful-booker.herokuapp.com/apidoc/index.html) API, written in **Python + pytest**.
 
-![API Tests](https://github.com/<your-username>/qa-api-tests/actions/workflows/api-tests.yml/badge.svg)
+[![API Tests](https://github.com/sndrbence/qa-api-tests/actions/workflows/api-tests.yml/badge.svg)](https://github.com/sndrbence/qa-api-tests/actions/workflows/api-tests.yml)
 
 ## What is covered
 
